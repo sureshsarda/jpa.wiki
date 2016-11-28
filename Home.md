@@ -3,6 +3,6 @@ Welcome!
 # Introduction
 
 # Scope
-Spring Data
-Hibernate
-JDBC
+* Spring Data
+* Hibernate
+* JDBC
